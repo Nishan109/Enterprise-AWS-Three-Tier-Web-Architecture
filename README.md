@@ -607,4 +607,15 @@ Open `http://<ELB_DNS>` in your browser to access the live dashboard!
 
 ---
 
-**Built by Nishan Singh** · AWS Three-Tier Web Architecture Project
+## 👨‍💻 About the Architect
+
+> ### 👋 Hello Everyone!
+> **My name is Nishan Singh.** I am a **Cloud Engineer & Infrastructure Design Specialist**.
+> 
+> I specialize in designing and deploying production-grade, highly available, and security-hardened cloud architecture on **Amazon Web Services (AWS)**. My focus is on building resilient multi-tier network topologies, automated deployments, and scalable infrastructure.
+> 
+> 📬 **Connect with me:** [GitHub Profile](https://github.com/Nishan109)
+
+---
+
+**Designed & Deployed by Nishan Singh** · AWS Three-Tier Web Architecture Project
